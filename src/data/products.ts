@@ -1,0 +1,78 @@
+import { Product } from '../types';
+
+export const mockProducts: Product[] = [
+  {
+    id: '1',
+    name: 'Wireless Bluetooth Headphones',
+    price: 79.99,
+    description: 'High-quality wireless headphones with noise cancellation, 30-hour battery life, and crystal-clear sound quality. Perfect for music lovers and professionals.',
+    image: 'https://images.pexels.com/photos/3394650/pexels-photo-3394650.jpeg?auto=compress&cs=tinysrgb&w=800',
+    category: 'Electronics',
+    inStock: true,
+  },
+  {
+    id: '2',
+    name: 'Ergonomic Office Chair',
+    price: 249.99,
+    description: 'Professional ergonomic office chair with lumbar support, adjustable height, and premium materials. Designed for all-day comfort.',
+    image: 'https://images.pexels.com/photos/1957477/pexels-photo-1957477.jpeg?auto=compress&cs=tinysrgb&w=800',
+    category: 'Furniture',
+    inStock: true,
+  },
+  {
+    id: '3',
+    name: 'Smartphone with Triple Camera',
+    price: 699.99,
+    description: 'Latest smartphone featuring a triple camera system, 5G connectivity, and all-day battery life. Capture stunning photos and stay connected.',
+    image: 'https://images.pexels.com/photos/1092644/pexels-photo-1092644.jpeg?auto=compress&cs=tinysrgb&w=800',
+    category: 'Electronics',
+    inStock: true,
+  },
+  {
+    id: '4',
+    name: 'Leather Messenger Bag',
+    price: 129.99,
+    description: 'Handcrafted leather messenger bag with multiple compartments. Perfect for work, travel, or everyday use.',
+    image: 'https://images.pexels.com/photos/2905238/pexels-photo-2905238.jpeg?auto=compress&cs=tinysrgb&w=800',
+    category: 'Accessories',
+    inStock: true,
+  },
+  {
+    id: '5',
+    name: 'Coffee Maker Pro',
+    price: 189.99,
+    description: 'Professional-grade coffee maker with programmable settings, thermal carafe, and built-in grinder for the perfect cup every time.',
+    image: 'https://images.pexels.com/photos/324028/pexels-photo-324028.jpeg?auto=compress&cs=tinysrgb&w=800',
+    category: 'Kitchen',
+    inStock: true,
+  },
+  {
+    id: '6',
+    name: 'Fitness Tracker Watch',
+    price: 149.99,
+    description: 'Advanced fitness tracker with heart rate monitoring, GPS, sleep tracking, and 7-day battery life.',
+    image: 'https://images.pexels.com/photos/393047/pexels-photo-393047.jpeg?auto=compress&cs=tinysrgb&w=800',
+    category: 'Electronics',
+    inStock: true,
+  },
+  {
+    id: '7',
+    name: 'Organic Cotton T-Shirt',
+    price: 29.99,
+    description: 'Comfortable organic cotton t-shirt available in multiple colors. Sustainably made and ethically sourced.',
+    image: 'https://images.pexels.com/photos/996329/pexels-photo-996329.jpeg?auto=compress&cs=tinysrgb&w=800',
+    category: 'Clothing',
+    inStock: false,
+  },
+  {
+    id: '8',
+    name: 'Wireless Charging Pad',
+    price: 39.99,
+    description: 'Fast wireless charging pad compatible with all Qi-enabled devices. Sleek design with LED indicator.',
+    image: 'https://images.pexels.com/photos/4526743/pexels-photo-4526743.jpeg?auto=compress&cs=tinysrgb&w=800',
+    category: 'Electronics',
+    inStock: true,
+  },
+];
+
+export const featuredProducts = mockProducts.slice(0, 4);
